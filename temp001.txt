@@ -1,3 +1,1 @@
-vless://2fb05676-8285-433a-be20-6be525e07306@191.101.8.15:443?security=tls&encryption=none&insecure=0&headerType=&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=uyut.dombyt.uk#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Roubaix%20%7C%20%5BBL%5D
-
-hysteria2://vpn_8347589144_51_41073278@95.85.229.144:8444?security=tls&alpn=h3&insecure=0&sni=cf.ymni.org#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
+vless://ae727302-8491-4887-b1c5-559cf7e348bf@619d4dt.pl12.safetunn.shop:443?security=reality&encryption=none&pbk=CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8&headerType=&fp=firefox&spx=%2F&type=tcp&sni=619d4dt.pl12.safetunn.shop&sid=3931b14844ada3ca#%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Tel%20Aviv%20%7C%20%5BBL%5D
