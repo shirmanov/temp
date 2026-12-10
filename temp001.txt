@@ -1,1 +1,1 @@
-hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?security=tls&insecure=0&sni=img.chesslore.wiki#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
+vless://c10d882e-f5e0-4015-9987-c566e43ef8ad@nl3-48k.wcloud.su:3019?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=grpc&allowInsecure=0&sni=nl3-48k.wcloud.su#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
