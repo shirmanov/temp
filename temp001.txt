@@ -1,1 +1,1 @@
-vless://ae727302-8491-4887-b1c5-559cf7e348bf@619d4dt.pl12.safetunn.shop:443?security=reality&encryption=none&pbk=CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8&headerType=&fp=firefox&spx=%2F&type=tcp&sni=619d4dt.pl12.safetunn.shop&sid=3931b14844ada3ca#%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Tel%20Aviv%20%7C%20%5BBL%5D
+hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?security=tls&insecure=0&sni=img.chesslore.wiki#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
