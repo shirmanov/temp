@@ -1,1 +1,2 @@
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@79.182.72.202:443?security=reality&encryption=none&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&headerType=&fp=firefox&type=tcp&sni=ea3933t.ee5.tidalnest.shop&sid=8bb8b79f1b956c75#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%2C%20Tallinn%20%7C%20%5BBL%5D
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:2096?security=tls&encryption=none&insecure=0&host=xx.jimobenpao.com&fp=edge&type=ws&allowInsecure=0&sni=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
+
