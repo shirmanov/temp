@@ -1,1 +1,2 @@
-vless://800a232e-97a0-4025-a3ab-afe7636ccacb@142.251.154.158:443?security=tls&encryption=none&insecure=0&host=tm-google-cloud-129624482720.europe-central2.run.app&fp=firefox&type=ws&allowInsecure=0&sni=www.google.com#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
+vless://90c77542-f346-49d9-b7f7-ed1d2e4627d1@6ec586x.ch2.brisbyne.shop:443?mode=auto&path=%2Fd9ba16ed4c6a&security=reality&encryption=none&pbk=WcRJg2n6SOZXGXvaHQh2CsDuS4_s7lZc7dTq54WQ_BE&fp=firefox&spx=%2F&type=xhttp&sni=6ec586x.ch2.brisbyne.shop&sid=efcda485af1d1ccf#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D
+
